@@ -16,7 +16,7 @@ Checkout Rescue proposes a smart recovery layer for failed payments. When a paym
 
 - Product case study homepage with problem, hypothesis, MVP scope, and portfolio navigation.
 - Interactive checkout simulator with context-aware recovery recommendations.
-- Static product analytics dashboard with KPIs, funnel metrics, failure reasons, and recovery method performance.
+- Static product analytics dashboard, using simulated data, with KPIs, funnel metrics, failure reasons, and recovery method performance.
 - Product Requirements Document covering goals, scope, requirements, target users, risks, and success metrics.
 - Experiment plan covering hypothesis, A/B design, event tracking, rollout, guardrails, and decision rules.
 - Shared navigation and footer across all routes.
@@ -77,4 +77,4 @@ npm run build
 
 ## Disclaimer
 
-This is an independent portfolio case study and is not affiliated with Noon.
+This is an independent portfolio case study and is not affiliated with Noon. All dashboard metrics, including the 42.6% recovery rate and 38,420 AED rescued, are simulated.

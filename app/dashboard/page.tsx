@@ -151,6 +151,10 @@ export default function DashboardPage() {
               A product analytics view for monitoring failed payments, recovery
               performance, and rescued revenue.
             </p>
+            <p className="mt-4 max-w-3xl text-sm leading-7 text-yellow-100">
+              All figures on this page are simulated for this case study. They
+              are not results from a live product.
+            </p>
           </div>
         </div>
       </section>
@@ -209,7 +213,7 @@ export default function DashboardPage() {
                 PM Insights
               </p>
               <h2 className="mt-3 text-2xl font-semibold text-white">
-                What the data suggests
+                What this simulated data suggests
               </h2>
               <div className="mt-6 space-y-3">
                 {insights.map((insight) => (
