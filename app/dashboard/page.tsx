@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const kpis = [
   {
     label: "Checkout completion rate",
-    value: "78.4%",
+    value: "80.6%",
   },
   {
     label: "Payment failure rate",
